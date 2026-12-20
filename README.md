@@ -17,14 +17,12 @@ At the cross sections where the limits are set, the dark matter's potential ener
 
 **Summary of results**
 
-|Result|Status|
-|---|---|
-|An exact rule for how the wind force is shared between nested bodies|New, unconfirmed|
-|The weak-scattering formula fails near the published MICROSCOPE limits, and the true signal depends on the sign of the coupling|New, unconfirmed|
-|Screening thresholds quoted in an earlier torsion-balance paper appear inconsistent with that paper's own equations|New, unconfirmed|
-|Comparing a target with a half-density copy cancels the weak-scattering signal and reveals the coupling's sign|New, unconfirmed|
-|A tuned resonance in a nested shell could measure the dark matter's speed distribution, including direction|New, unconfirmed|
-|An acoustic analogue: minimising total drag moves the remaining force entirely onto one body|New, unconfirmed|
+1. An exact rule for how the wind force is shared between nested bodies.
+2. The weak-scattering formula fails near the published MICROSCOPE limits, and the true signal depends on the sign of the coupling.
+3. Screening thresholds quoted in an earlier torsion-balance paper appear inconsistent with that paper's own equations.
+4. Comparing a target with a half-density copy cancels the weak-scattering signal and reveals the coupling's sign.
+5. A tuned resonance in a nested shell could measure the dark matter's speed distribution, including direction.
+6. An acoustic analogue: minimising total drag moves the remaining force entirely onto one body.
 
 ## 1. How the force is shared between nested bodies
 
@@ -46,7 +44,7 @@ In the exact calculation the outer mass partly shields the inner one. This adds 
 
 $$D = \alpha k^2 + \beta U + \cdots$$
 
-where $U$ is the strength of the potential inside the masses. The first term is the weak-scattering result. The second is new and changes sign with the coupling.
+where $U$ is the strength of the potential inside the masses. The first term is the weak-scattering result. The second is missing from the weak-scattering result and changes sign with the coupling.
 
 For the real MICROSCOPE cylinders, the weak-scattering result is only valid when the potential divided by the kinetic energy is well below about 6.6 (SUREF) or 10 (SUEP). This condition does not depend on the size of the bodies. The approximation can fail for the *difference* between the two masses while still being accurate for each mass on its own.
 
@@ -81,7 +79,7 @@ At 10 meV and speed $10^{-3}c$:
 
 The iron values differ by a factor of about 86,000. The cause of the discrepancy is not known.
 
-For the test bodies themselves, the correction is smaller than this suggests. At 30 meV the weak-scattering result is within about 11% at the experiment's sensitivity. The paper already notes that the beryllium–titanium signal cancels near 50 meV. What is new is that **the cancellation point moves with the coupling**. At $10^{-48}$ cm² it lies at about 62 meV with weak scattering, 61 meV with exact repulsive scattering and 51 meV with exact attractive scattering (for one of the two radius models). Near 60 meV an attractive coupling can reverse the predicted sign. The enclosure walls and the real apparatus geometry would need to be modelled before revised limits could be stated.
+For the test bodies themselves, the correction is smaller than this suggests. At 30 meV the weak-scattering result is within about 11% at the experiment's sensitivity. The paper already notes that the beryllium–titanium signal cancels near 50 meV. The cancellation point, however, **moves with the coupling**. At $10^{-48}$ cm² it lies at about 62 meV with weak scattering, 61 meV with exact repulsive scattering and 51 meV with exact attractive scattering (for one of the two radius models). Near 60 meV an attractive coupling can reverse the predicted sign. The enclosure walls and the real apparatus geometry would need to be modelled before revised limits could be stated.
 
 ## 4. Measuring the sign of the coupling
 
@@ -122,7 +120,7 @@ That is about 21,000 times the original signal.
 
 ## 6. An acoustic analogue
 
-The same mathematics describes sound waves pushing on layered particles. Acoustic designs that cancel the total radiation force on a particle are already known [4].
+The same mathematics describes sound waves pushing on layered particles. Acoustic designs that cancel the total radiation force on a particle already exist [4].
 
 Consider a fluid core and a fluid shell separated by a gap, with matched density and no losses. At low frequency the core and shell are pushed in opposite directions, with forces growing as $k^6$, while their sum grows only as $k^8$.
 
@@ -130,26 +128,12 @@ Consider a fluid core and a fluid shell separated by a gap, with matched density
 
 This held in 80 randomised geometries and 13 optimisation tests.
 
-## What is known and what is new
-
-**Known.** The total force law $\propto 4\pi k a^2$ is textbook. The first-order shielding coefficient in Section 2 matches one derived by Banerjee & Brzeminski [5] for a different, static force ($-0.950$ there, $-0.949$ here). Exact scattering off single or separated spheres [6, 7], higher partial-wave resonances [7], the effective-range identity [8], directional dark-matter detection [9] and the acoustic force density [10] are all established.
-
-**New (unconfirmed).** The exact force-sharing rule. Its use to show that the weak-scattering differential fails at the MICROSCOPE limits, with cylinder coefficients and the coupling-sign dependence. The torsion-balance threshold discrepancy and the moving cancellation point. The density-scaling sign test. The dipole-resonance speed spectrometer. The acoustic load-exchange result. Targeted literature searches found no direct match for any of these.
-
 ## Limits
 
 - The cylinder results use a long-wavelength approximation, accurate to about 20% up to 5 meV. There is no full three-dimensional finite-wavelength solution for cylinders.
 - The satellite (about 300 kg) and the real housing geometry are not modelled.
 - Changes to published limits are rough recalibrations from a single published point, not reanalyses of experimental data.
 - The resonator and acoustic results assume ideal, lossless, perfectly concentric systems.
-- None of this has been reviewed by an outside expert.
-
-## Open questions
-
-1. **Breaking the symmetry.** Slightly deforming the resonator should split the dipole resonance into directional modes. Could that give a full three-dimensional velocity measurement?
-2. **Self-calibration.** Could the monopole and dipole resonances together determine the unknown coupling strength while also measuring the velocity distribution?
-3. **The torsion-balance enclosure.** Does modelling the real enclosure change the interpretation of the existing limits?
-4. **A laboratory test.** The acoustic prediction could be tested cheaply and would check the underlying force-sharing mathematics directly.
 
 ## References
 
@@ -157,11 +141,5 @@ This held in 80 randomised geometries and 13 optimisation tests.
 2. Matsumoto et al., [Torsion balances and sub-eV dark matter](https://arxiv.org/pdf/2506.07763), arXiv:2506.07763.
 3. [Phys. Rev. Lett. **136**, 121803](https://doi.org/10.1103/8lbh-lblh) (published version of [2]).
 4. Leão-Neto et al., [Phys. Rev. Applied **6**, 024025](https://doi.org/10.1103/PhysRevApplied.6.024025) (2016).
-5. Banerjee & Brzeminski, [EP-preserving wake force](https://arxiv.org/pdf/2611.00200), arXiv:2611.00200.
-6. Gan et al., [Matter effects](https://arxiv.org/pdf/2504.11522), arXiv:2504.11522.
-7. Gan & Xu, [Non-reciprocal background forces](https://arxiv.org/pdf/2612.17532), arXiv:2612.17532.
-8. Hammer & Lee, [Effective range expansion](https://arxiv.org/pdf/1002.4603), arXiv:1002.4603.
-9. [Directional axion detection](https://arxiv.org/abs/1806.05927), arXiv:1806.05927.
-10. Karlsen et al., [Acoustic force density](https://arxiv.org/pdf/1605.06089), arXiv:1605.06089.
 
 Text licensed under CC BY 4.0.
