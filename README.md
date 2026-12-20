@@ -5,8 +5,6 @@ Checking and extending recent Kavli IPMU proposals for detecting light dark matt
 
 **Author: Thomas Doherty, with computational and theory assistance from Claude (Anthropic) and Codex (OpenAI)**
 
-**Status.** Awaiting expert review. Every result below is new and unconfirmed unless marked as known. The results were checked numerically against independent calculations and controls. No experimental data were reanalysed.
-
 ---
 
 ## The question
